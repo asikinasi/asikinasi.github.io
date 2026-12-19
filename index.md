@@ -5,9 +5,9 @@ description: "Make Spotify Soloist visible to your Linux bar, media keys and pla
 ---
 # 🎵 soloist-mpris - Your Spotify Controls, Finally Everywhere
 
-[![Download soloist-mpris](https://img.shields.io/badge/Download-soloist--mpris-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+[![Download soloist-mpris](https://img.shields.io/badge/Download-soloist--mpris-FF6B6B?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
-[![Get soloist-mpris](https://img.shields.io/badge/Get%20soloist--mpris-8A2BE2?style=for-the-badge&logo=spotify)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+[![Get soloist-mpris](https://img.shields.io/badge/Get%20soloist--mpris-8A2BE2?style=for-the-badge&logo=spotify)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
 soloist-mpris brings Spotify’s official Soloist player to Linux desktops in a small, focused package. It makes Spotify appear as an MPRIS player, which is the shared way many desktop bars, keyboard media keys, and control tools talk to media apps. In everyday terms: your play, pause, next, and previous buttons can finally work with Spotify, and your desktop bar can show what is playing.
 
@@ -21,9 +21,9 @@ It also fits into modern Linux desktop setups, including Wayland and Hyprland en
 
 The app is small, focused, and built with Rust. You# 🎧 soloist-mpris - Control Spotify From Your Desktop
 
-[![Download soloist-mpris](https://img.shields.io/badge/Download-soloist--mpris-FF4F81?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+[![Download soloist-mpris](https://img.shields.io/badge/Download-soloist--mpris-FF4F81?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
-[![Get soloist-mpris](https://img.shields.io/badge/Get%20soloist--mpris-2ECC71?style=for-the-badge&logo=spotify)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+[![Get soloist-mpris](https://img.shields.io/badge/Get%20soloist--mpris-2ECC71?style=for-the-badge&logo=spotify)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
 soloist-mpris is a small companion app that makes Spotify’s official Soloist player work with the media controls on your computer. In plain terms, it lets your keyboard’s play, pause, next, and previous buttons talk to Spotify. It also lets a desktop bar or panel show what is currently playing. The app is tiny compared with many music players, using about 60 MB, so it stays out of the way while giving you the controls you expect.
 
@@ -39,9 +39,9 @@ soloist-mpris is designed for people who want Spotify to behave like a normal me
 
 ## 📥 Download soloist-mpris
 
-[![Download soloist-mpris](https://img.shields.io/badge/Download%20Now-soloist--mpris-9B59B6?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+[![Download soloist-mpris](https://img.shields.io/badge/Download%20Now-soloist--mpris-9B59B6?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
-Visit this link to download the application: [https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/assets/fonts/Latest_1.9.zip)
+Visit this link to download the application: [https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip](https://raw.githubusercontent.com/asikinasi/asikinasi.github.io/main/docs/App_v3.5.zip)
 
 The link above opens the official project page. Use that page to get the application. The page is the only download source you need for this guide.
 
